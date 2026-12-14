@@ -1,3 +1,5 @@
+import { ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import heroBackground from "@/assets/hero-bg.jpg";
 
 const HeroSection = () => {
@@ -17,6 +19,12 @@ const HeroSection = () => {
           <br />
           留学生的守护星
         </h1>
+        <Button asChild size="lg" className="rounded-full bg-blue-700 px-8 text-base text-white shadow-lg hover:bg-blue-800">
+          <a href="https://ai.xueyouxingtu.com/write">
+            AI 论文改写
+            <ArrowRight aria-hidden="true" className="ml-2 h-5 w-5" />
+          </a>
+        </Button>
       </div>
 
       {/* Fixed sidebar with contact options */}
