@@ -33,7 +33,7 @@ const Header = () => {
         </div>
 
         {/* Navigation */}
-        <nav className="hidden md:flex items-center space-x-6">
+        <nav className="hidden md:flex items-center md:space-x-0 xl:space-x-6 md:[&_button]:px-1 lg:[&_button]:px-3">
           {/* Region Dropdown */}
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
@@ -134,6 +134,10 @@ const Header = () => {
             </div>
           ))}
         </nav>
+
+        <Button asChild className="ml-auto md:ml-0 bg-blue-700 hover:bg-blue-800 text-white">
+          <a href="https://ai.xueyouxingtu.com/write">AI 工作台</a>
+        </Button>
 
         {/* Mobile menu button */}
         <Button variant="ghost" className="md:hidden">
